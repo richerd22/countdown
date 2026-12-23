@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Leader",
+  "definition": "The strip at the head or tail of a reel, carrying threading marks, sync marks and usually a countdown.",
+  "section": "leader",
+  "source_url": "https://www.nfsa.gov.au/node/5566"
+ },
+ {
+  "term": "Academy leader",
+  "definition": "The 1930 US standard, with a number every foot of 35mm film and the last number at 3.",
+  "section": "leader",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html"
+ },
+ {
+  "term": "Society leader",
+  "definition": "A 1951 SMPTE design for television, counting feet with upright numbers inside circles and crosshairs.",
+  "section": "leader",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html"
+ },
+ {
+  "term": "Universal leader",
+  "definition": "The SMPTE leader standardized in 1966, counting seconds from 8 to 2 with a sweeping hand.",
+  "section": "leader",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html"
+ },
+ {
+  "term": "Picture start",
+  "definition": "The marked frame at the top of the countdown, used to line up the film before running it.",
+  "section": "leader",
+  "source_url": "https://www.nfsa.gov.au/node/5566"
+ },
+ {
+  "term": "2-pop",
+  "definition": "A one-frame 1 kHz beep exactly two seconds before the first frame of picture, used to check sync.",
+  "section": "leader",
+  "source_url": "https://www.sfu.ca/~gotfrit/ZAP_Sept.3_99/t/two_beep.html"
+ },
+ {
+  "term": "Motor cue",
+  "definition": "The first corner mark near the end of a reel, telling the projectionist to start the other machine.",
+  "section": "leader",
+  "source_url": "https://sprocketschool.org/wiki/Cues"
+ },
+ {
+  "term": "Changeover cue",
+  "definition": "The second corner mark, telling the projectionist to switch projectors.",
+  "section": "leader",
+  "source_url": "https://sprocketschool.org/wiki/Cues"
+ },
+ {
+  "term": "Leader lady",
+  "definition": "A reference image, usually of a woman, cut into leader so a lab could check color and density. Long known in the US trade as a China Girl.",
+  "section": "leader",
+  "source_url": "https://chicagofilmsociety.org/projects/leaderladies/"
+ },
+ {
+  "term": "VT clock",
+  "definition": "A clock face and label recorded before a TV program so the tape could be identified and started on time.",
+  "section": "leader",
+  "source_url": "https://www.pebblemill.org/?p=6578"
+ },
+ {
+  "term": "Clock number",
+  "definition": "The unique code on the slate of a UK television commercial.",
+  "section": "leader",
+  "source_url": "https://help.clearcast.co.uk/en/article/how-do-i-create-a-clock-number-and-slate"
+ },
+ {
+  "term": "Shot clock",
+  "definition": "A clock limiting how long a team can hold the ball before shooting, 24 seconds in the NBA.",
+  "section": "clocks",
+  "source_url": "https://official.nba.com/rule-no-7-24-second-clock"
+ },
+ {
+  "term": "Play clock",
+  "definition": "The NFL clock for snapping the ball: 40 seconds from the end of a play, or 25 after certain stoppages.",
+  "section": "clocks",
+  "source_url": "https://operations.nfl.com/the-rules/nfl-video-rulebook/play-clock"
+ },
+ {
+  "term": "Pitch timer",
+  "definition": "Major League Baseball's clock between pitches, in use since 2023.",
+  "section": "clocks",
+  "source_url": "https://www.mlb.com/glossary/rules/pitch-timer"
+ },
+ {
+  "term": "Stoppage time",
+  "definition": "Time a soccer referee adds to a half for play lost to injuries, substitutions and delays.",
+  "section": "clocks",
+  "source_url": "https://theifab.com/laws/latest/the-duration-of-the-match"
+ },
+ {
+  "term": "Long count",
+  "definition": "A knockdown count that runs over 10 seconds, after the Dempsey-Tunney fight of 1927.",
+  "section": "clocks",
+  "source_url": "https://vault.si.com/vault/1987/09/28/was-jack-dempsey-robbed-by-the-long-count"
+ },
+ {
+  "term": "Flag",
+  "definition": "On an analog chess clock, the small marker that falls when a player's time runs out.",
+  "section": "clocks",
+  "source_url": "https://www.chess.com/blog/GeneralSalesTax/the-history-of-the-chess-game-clock"
+ },
+ {
+  "term": "Increment",
+  "definition": "A fixed amount of time added to a chess player's clock after each move.",
+  "section": "clocks",
+  "source_url": "https://patents.google.com/patent/US4884255"
+ }
+]

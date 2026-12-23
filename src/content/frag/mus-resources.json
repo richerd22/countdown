@@ -1,0 +1,32 @@
+[
+ {
+  "title": "David Berger on conducting jazz ensembles",
+  "url": "https://jazz.org/wp-content/uploads/2024/04/David-Berger-On-Conducting-Jazz-Ensembles-edited.pdf",
+  "why": "A working bandleader explains the two-bar count-off and why tempo is the hard part."
+ },
+ {
+  "title": "NPR on 50 years of American Top 40",
+  "url": "https://www.npr.org/2020/07/03/886827081/50-years-ago-casey-kasem-began-counting-down-the-hits-on-american-top-40",
+  "why": "How a weekly countdown went from seven stations to more than 500."
+ },
+ {
+  "title": "Countdown Uncovered, National Film and Sound Archive of Australia",
+  "url": "https://www.nfsa.gov.au/stories/articles/countdown-uncovered",
+  "why": "The archive's own history of the ABC show."
+ },
+ {
+  "title": "Bringing Dark Patterns to Light, FTC",
+  "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+  "why": "The staff report that names and pictures the fake countdown clock."
+ },
+ {
+  "title": "Understanding Timing Adjustable, W3C",
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+  "why": "The accessibility rule for any website that puts people on a clock."
+ },
+ {
+  "title": "The Clock of the Long Now",
+  "url": "https://longnow.org/clock/",
+  "why": "The foundation's progress notes on a clock meant to run for 10,000 years."
+ }
+]

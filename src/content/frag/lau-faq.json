@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who invented the countdown?",
+  "a": "Nobody holds a clean claim. Jules Verne called the seconds before a cannon shot in an 1889 novel, George Griffith counted from 10 in an 1897 story, and Fritz Lang's 1929 film Woman in the Moon is usually credited with the first rocket countdown.",
+  "section": "basics"
+ },
+ {
+  "q": "What does the T in T-minus stand for?",
+  "a": "NASA sources have given both \"time\" and \"test.\" The last Space Shuttle launch director, Mike Leinbach, said \"test.\"",
+  "section": "launch"
+ },
+ {
+  "q": "What is the difference between T-minus and L-minus?",
+  "a": "L-minus is the real time left until liftoff. T-minus follows the list of launch steps and stops during planned holds.",
+  "section": "launch"
+ },
+ {
+  "q": "Why does a launch countdown have holds?",
+  "a": "They are spare time built into the schedule. The team can fix a problem without moving the liftoff time.",
+  "section": "launch"
+ },
+ {
+  "q": "Do Russian rockets have a countdown?",
+  "a": "Yes. Soyuz launches run to a timed sequence, and the calls are named steps such as \"ignition\" and \"liftoff.\"",
+  "section": "launch"
+ },
+ {
+  "q": "Who counted down Apollo 11?",
+  "a": "Jack King, NASA's launch commentator at the Kennedy Space Center.",
+  "section": "launch"
+ },
+ {
+  "q": "Does counting to 10 help with anger?",
+  "a": "Sometimes. In a 2016 study a pause of about 30 seconds reduced aggression in worn-down people when the other person could retaliate, and increased it when they could not.",
+  "section": "basics"
+ },
+ {
+  "q": "Are online shopping countdown timers fake?",
+  "a": "Some are. A European check published in January 2023 found fake countdown timers on 42 of 399 online shops.",
+  "section": "basics"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1889",
+  "label": "Verne calls the seconds",
+  "detail": "Jules Verne's novel Topsy-Turvy gives the time left at 20, 10, five and one second before a giant cannon is fired.",
+  "source_url": "https://verniana.julesverne.ca/volumes/11/Abstracts/Arebours.html",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1897",
+  "label": "A comet and a count of 10",
+  "detail": "George Griffith's story The Great Crellin Comet counts down the last 10 seconds before a cannon fires. It ran in Pearson's Weekly at Christmas; one source dates it to 1898.",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/the-first-countdown-150644761/",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1929-10-15",
+  "label": "Woman in the Moon",
+  "detail": "Fritz Lang's film premieres in Berlin with title cards counting down to a rocket launch.",
+  "source_url": "https://www.filmportal.de/en/movie/frau-im-mond_ea43d4a69ed75006e03053d50b37753d",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1945-07-16",
+  "label": "Trinity",
+  "detail": "Samuel Allison counts down the final seconds before the test.",
+  "source_url": "https://ahf.nuclearmuseum.org/ahf/profile/samuel-k-allison",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1952-04-22",
+  "label": "A count on live television",
+  "detail": "A voice counts the last 30 seconds before the first nuclear test broadcast live across the United States.",
+  "source_url": "https://www.history.com/articles/live-from-nevada-its-an-a-bomb-test",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1952",
+  "label": "The word appears",
+  "detail": "Merriam-Webster dates the first known use of countdown to around this year.",
+  "source_url": "https://www.merriam-webster.com/dictionary/countdown",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1960-11-21",
+  "label": "The four-inch flight",
+  "detail": "A Mercury-Redstone lights on time, rises a few inches and settles back on the pad.",
+  "source_url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch9-7.htm",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1969-07-16",
+  "label": "Apollo 11",
+  "detail": "Jack King reads the final count for the first Moon landing mission.",
+  "source_url": "https://www.nasa.gov/news-release/nasa-mourns-loss-of-former-launch-commentator-jack-king/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1972-12-07",
+  "label": "Apollo 17 leaves late",
+  "detail": "The sequencer stops the count at 30 seconds. Liftoff comes 2 hours 40 minutes behind schedule.",
+  "source_url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_17a_Summary.htm",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1979-12-15",
+  "label": "Ariane's first try",
+  "detail": "The first Ariane is counted down, lights its engines and stays on the pad.",
+  "source_url": "https://www.esa.int/About_Us/ESA_history/Part_3_-_Preparing_for_the_launch",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1984-06-26",
+  "label": "First Shuttle pad abort",
+  "detail": "Discovery's computers stop the launch at four seconds with two of three engines lit.",
+  "source_url": "https://www.nasa.gov/history/sts-41d-and-the-first-space-shuttle-launch-pad-abort/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2023-01-30",
+  "label": "Fake timers counted",
+  "detail": "A European check of 399 online shops finds 42 with fake countdown timers.",
+  "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_418/IP_23_418_EN.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-04-01",
+  "label": "Artemis II",
+  "detail": "Liftoff at 6:35 p.m. Eastern after a stretched hold at 10 minutes.",
+  "source_url": "https://www.nasa.gov/blogs/missions/2026/04/01/live-artemis-ii-launch-day-updates",
+  "era": "2000-now"
+ }
+]

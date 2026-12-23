@@ -1,0 +1,62 @@
+# The Countdown: why we count backward - rocket launches, film leader, New Year's Eve, shot clocks and T-minus
+
+> An independent, cited field guide to countdowns: who counted backward first, what T-minus and a hold mean, why film leader stops at 2, when crowds started counting at New Year, what drops at midnight, shot clocks, crosswalk signals, live TV, count-ins and chart shows.
+
+Independent cited field guide, 23,934 words, 408 sources, updated December 2026. Independent. Not affiliated with any agency, organizer, team, broadcaster or maker. General information, not legal advice.
+
+## Sections
+- [Backward to zero](https://countdown.cold.fyi/basics/): A countdown says the time left out loud, in equal steps, so everybody arrives at the same instant together. Jules Verne called the seconds before a cannon shot in 1889, a German film put the count in front of a rocket in 1929, and the word itself only shows up in the early 1950s. Zero is optional: plenty of famous counts end on "now," "ignition" or "liftoff" instead.
+- [T-minus](https://countdown.cold.fyi/launch/): A launch countdown is a shared to-do list with a clock attached, and it is built to stop. A 1929 film put 10 seconds in front of a rocket first, but the holds, the polls and the computer that takes over near the end belong to the launch crews. The numbers most people hear are read by a commentator, and in some countries nobody counts to liftoff at all.
+- [Picture start](https://countdown.cold.fyi/leader/): Film leader is the strip at the head of a reel that lets a projector get up to speed, and its falling numbers tell the projectionist how much film is left before the picture. The 1930 Academy leader counted feet; the 1960s Universal leader, the one with the sweeping hand, counts seconds. Both go black for the last two seconds, so the "one" everybody remembers was never there.
+- [Ten seconds to midnight](https://countdown.cold.fyi/midnight/): The New Year's countdown is younger than the ball. A ball first came down over Times Square on December 31, 1907, but the earliest broadcast count anyone has found is from the end of 1957, and the crowd in the square did not join in until the last seconds of 1978. Much of the world still does midnight another way, with bells, grapes, waves or a jump off a chair.
+- [When everybody counts at once](https://countdown.cold.fyi/crowd/): A countdown gives a crowd of strangers the same words at the same moment, and experiments have found that speaking or moving in unison makes people feel closer and cooperate more. The habit has spread to tree lightings, Olympic clocks and election nights. The hazards are practical: the thing may not happen on zero, and a very large crowd needs managing long before ten and well after one.
+- [Beat the buzzer](https://countdown.cold.fyi/clocks/): Sport counts down when it wants to force somebody to act: 24 seconds to shoot, 40 to snap, 15 to pitch. Basketball's shot clock came from a division sum in 1954, soccer still counts up and lets the referee decide when it is over, and Formula 1 hides the last moment on purpose so nobody can time it. Some arguments over the last second have never been settled.
+- [Four, three, don't walk](https://countdown.cold.fyi/street/): A pedestrian countdown tells you how many seconds of flashing hand are left, and in the US new signals on longer crossings have had to have one since the 2009 rulebook. Studies of whether it prevents crashes run from a drop of about two-thirds to a 26 percent rise. Trains, washers and pizza apps count down too, though most of them are guessing.
+- [Stand by, five, four](https://countdown.cold.fyi/show/): Live shows run on two clocks: one counting to the start, one counting to the moment somebody else needs the air, the stage or the quiet. Crews warn, stand by and go. The last few numbers are often fingers, because by then the microphones may be open.
+- [One, two, three, four](https://countdown.cold.fyi/music/): A count-in gives a band its tempo and its meter before anyone plays. Chart shows run the other way and keep No. 1 for last. Dance tracks build to a drop, sometimes with the numbers left in, and a good many rock records kept the count on the tape.
+- [Still counting](https://countdown.cold.fyi/now/): By December 2026 a countdown is something you can stick on a photo, bolt to a checkout page or watch with millions of strangers. Rockets and New Year's Eve still draw the crowds, the UK regulator has fined two retailers in cases that involved timed offers, and a few very long clocks are still running toward dates most people would rather not discuss.
+
+## Tools and data
+- Things that drop at midnight on New Year's Eve: https://countdown.cold.fyi/drops/ (data https://countdown.cold.fyi/drops.json)
+- Famous countdowns: launches, broadcasts, New Years and finals: https://countdown.cold.fyi/moments/ (data https://countdown.cold.fyi/moments.json)
+- Countdown timers in use: sport, street, stage, home and science: https://countdown.cold.fyi/timers/ (data https://countdown.cold.fyi/timers.json)
+- Songs and shows that count: count-ins, countdowns and chart shows: https://countdown.cold.fyi/songs/ (data https://countdown.cold.fyi/songs.json)
+- https://countdown.cold.fyi/sections.json, https://countdown.cold.fyi/sources.json, https://countdown.cold.fyi/timeline.json
+- Everything on one page: https://countdown.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

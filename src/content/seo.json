@@ -1,0 +1,79 @@
+{
+ "title": "The Countdown: why we count backward - rocket launches, film leader, New Year's Eve, shot clocks and T-minus",
+ "description": "An independent, cited field guide to countdowns: who counted backward first, what T-minus and a hold mean, why film leader stops at 2, when crowds started counting at New Year, what drops at midnight, shot clocks, crosswalk signals, live TV, count-ins and chart shows.",
+ "paths": [
+  {
+   "who": "Has 10 seconds",
+   "title": "The idea",
+   "blurb": "Why we count backward, and who got there first.",
+   "slugs": [
+    "basics",
+    "launch",
+    "midnight"
+   ]
+  },
+  {
+   "who": "Works in the booth",
+   "title": "The show",
+   "blurb": "Leader, two-pops, stand by and the last fingers.",
+   "slugs": [
+    "leader",
+    "show",
+    "music"
+   ]
+  },
+  {
+   "who": "Watches the clock",
+   "title": "The game",
+   "blurb": "Shot clocks, pitch clocks and the last second that won't end.",
+   "slugs": [
+    "clocks",
+    "street"
+   ]
+  },
+  {
+   "who": "Will be in the crowd",
+   "title": "The night",
+   "blurb": "What drops, who counts and what's still running.",
+   "slugs": [
+    "midnight",
+    "crowd",
+    "now"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who invented the countdown?",
+   "a": "No single person. Jules Verne counted down to a cannon shot in an 1889 novel, George Griffith did it in a story in 1897, and Fritz Lang's 1929 film Woman in the Moon is usually credited with the first countdown before a rocket launch."
+  },
+  {
+   "q": "What is the difference between T-minus and L-minus?",
+   "a": "L-minus is the real time left until liftoff. T-minus is the position in the launch checklist, and it stops during planned holds while L-minus keeps running."
+  },
+  {
+   "q": "When did people start counting down at New Year?",
+   "a": "The earliest broadcast count found so far is Ben Grauer's at the end of 1957. The crowd in Times Square first counted in the last seconds of December 31, 1978."
+  },
+  {
+   "q": "Why does the film countdown stop at 2?",
+   "a": "The last two seconds of leader are black on purpose, which gives the projector a dark place to get up to speed before the picture starts."
+  },
+  {
+   "q": "Why is the NBA shot clock 24 seconds?",
+   "a": "A game has 2,880 seconds, and the men who set the rule in 1954 reckoned a good one had about 120 shots. 2,880 divided by 120 is 24."
+  },
+  {
+   "q": "What does the number on a crosswalk signal mean?",
+   "a": "How many seconds of flashing hand are left for people already crossing. Rules on starting to cross once it is running differ from place to place."
+  },
+  {
+   "q": "What is a count-in for?",
+   "a": "It tells the players how fast the song goes and how many beats are in a bar. The usual form is one or two bars, and the band comes in on the next one."
+  },
+  {
+   "q": "Why do ball drops mark the New Year?",
+   "a": "Ports once dropped a large ball at a fixed time each day so ships could set their clocks. Times Square borrowed the idea on December 31, 1907."
+  }
+ ]
+}

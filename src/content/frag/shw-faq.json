@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What does the number on a crosswalk signal mean?",
+  "a": "It is how many seconds the flashing hand will stay on, for people already crossing.",
+  "section": "street"
+ },
+ {
+  "q": "Can you start crossing during the countdown?",
+  "a": "It depends where you are. California has allowed it since January 1, 2018, if you are across before the steady hand appears.",
+  "section": "street"
+ },
+ {
+  "q": "Do countdown signals make crossing safer?",
+  "a": "Studies disagree. Results run from a 70 percent drop in Detroit to a 26 percent rise in Toronto.",
+  "section": "street"
+ },
+ {
+  "q": "Why does the last minute on a washing machine take so long?",
+  "a": "The display is an estimate. The machine revises it for load weight, balance, suds and water.",
+  "section": "street"
+ },
+ {
+  "q": "Why are the last numbers of a TV countdown silent?",
+  "a": "The presenter's microphone may be open by then, so the floor manager finishes the count on fingers.",
+  "section": "show"
+ },
+ {
+  "q": "What is backtiming?",
+  "a": "Subtracting a piece's length from a fixed end time to find when it has to start.",
+  "section": "show"
+ },
+ {
+  "q": "When is half hour called in a theater?",
+  "a": "30 minutes before curtain in the US and 35 minutes before in Britain.",
+  "section": "show"
+ },
+ {
+  "q": "Why is live TV a few seconds behind?",
+  "a": "Digital processing and relays add seconds, and some broadcasters add a deliberate delay so material can be cut.",
+  "section": "show"
+ }
+]

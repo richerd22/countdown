@@ -1,0 +1,32 @@
+[
+ {
+  "title": "MUTCD 11th Edition, Part 4",
+  "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf",
+  "why": "The current US rules for traffic signals, countdowns included."
+ },
+ {
+  "title": "Impact of countdown signals on traffic safety and efficiency",
+  "url": "https://maxapress.com/data/article/dts/preview/pdf/DTS-2023-0016.pdf",
+  "why": "A 2023 review of 46 studies of countdowns for drivers."
+ },
+ {
+  "title": "Miracle Workers",
+  "url": "https://www.dga.org/craft/dgaq/issues/1801-winter-2018/stage-managers",
+  "why": "Stage managers of live television describe timing a Super Bowl halftime show."
+ },
+ {
+  "title": "Television Production Handbook (1961)",
+  "url": "https://worldradiohistory.com/BOOKSHELF-ARH/Education/Television-Production-Handbook-Zetti-1st-1961.pdf",
+  "why": "A period manual with sample director's calls and a section on backtiming."
+ },
+ {
+  "title": "How 'Live' is Live TV?",
+  "url": "https://www.atlasobscura.com/articles/how-live-is-live-tv",
+  "why": "A short history of the broadcast delay, tape and all."
+ },
+ {
+  "title": "How SMPTE works",
+  "url": "https://blog.etcconnect.com/2017/02/time-smpte-works",
+  "why": "A lighting maker's plain explanation of timecode."
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "date": "1833",
+  "label": "Greenwich gets a time ball",
+  "detail": "The Royal Observatory begins signaling the time to ships on the Thames.",
+  "source_url": "https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1907-12-31",
+  "label": "First ball over Times Square",
+  "detail": "Iron and wood, 5 feet across, 700 pounds, 100 bulbs.",
+  "source_url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1923-12-31",
+  "label": "Big Ben on the radio",
+  "detail": "The BBC broadcasts the chimes at midnight for the first time.",
+  "source_url": "https://www.historytoday.com/archive/months-past/chimes-big-ben-broadcast-first-time",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1942",
+  "label": "The ball stays up",
+  "detail": "Wartime dimout rules stop the drop for 1942 and 1943.",
+  "source_url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1947-06",
+  "label": "The Doomsday Clock appears",
+  "detail": "Martyl Langsdorf draws it for the cover of the Bulletin.",
+  "source_url": "https://www.thebulletin.org/doomsday_clock/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1957-12-31",
+  "label": "Ben Grauer counts on air",
+  "detail": "The earliest New Year's countdown historian Alexis McCrossen has found. The crowd does not join in.",
+  "source_url": "https://www.smithsonianmag.com/history/why-do-we-count-down-to-the-new-year-180979289/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1972-12-31",
+  "label": "Dick Clark's New Year's show debuts",
+  "detail": "It airs on NBC for two years, then moves to ABC.",
+  "source_url": "https://televisionacademy.com/news/abc-dick-clark-rockin-new-years-eve-trivia",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1978-12-31",
+  "label": "Times Square counts aloud",
+  "detail": "The crowd joins the countdown for the first time, just before 1979 arrives.",
+  "source_url": "https://www.smithsonianmag.com/history/why-do-we-count-down-to-the-new-year-180979289/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Kiribati moves the date line",
+  "detail": "The whole country now shares one day, and its Line Islands get midnight first.",
+  "source_url": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2011-03-15",
+  "label": "London's Olympic clock stops",
+  "detail": "It freezes at 500 days, 7 hours, 6 minutes and 56 seconds, a day after its unveiling.",
+  "source_url": "https://www.cbsnews.com/news/2012-london-games-countdown-starts-with-glitches",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-10-15",
+  "label": "The leap second gets an end date",
+  "detail": "A vote in Versailles ends the practice from May 20, 2027.",
+  "source_url": "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027",
+  "era": "2000-now"
+ }
+]

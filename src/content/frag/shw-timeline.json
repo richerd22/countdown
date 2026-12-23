@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1924-02-05",
+  "label": "The BBC pips begin",
+  "detail": "Six pips are broadcast for the first time, at 9:30 p.m. The sixth marks the hour.",
+  "source_url": "https://www.rmg.co.uk/stories/time/bbc-pips-royal-observatory-greenwich-time-service",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1935-07-16",
+  "label": "Parking meters start work",
+  "detail": "Oklahoma City tests 175 meters on 14 blocks at a nickel an hour.",
+  "source_url": "https://www.okhistory.org/publications/enc/entry?entry=PA015",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1952",
+  "label": "A radio station delays its callers",
+  "detail": "WKAP in Pennsylvania uses tape to put phone calls on the air a few seconds late, the earliest such delay traced so far.",
+  "source_url": "https://www.atlasobscura.com/articles/how-live-is-live-tv",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1968-11-17",
+  "label": "The Heidi game",
+  "detail": "NBC leaves a football game at 7 p.m. Eastern for a scheduled movie. Oakland comes back to win 43-32.",
+  "source_url": "https://www.profootballhof.com/news/moments-in-nfl-history-the-heidi-bowl",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1971",
+  "label": "Timecode gets one format",
+  "detail": "The Society of Motion Picture and Television Engineers accepts a single standard for hours, minutes, seconds and frames, by one account. National approval follows in 1975.",
+  "source_url": "https://blog.etcconnect.com/2017/02/time-smpte-works",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1981",
+  "label": "The Underground gets dot matrix boards",
+  "detail": "A 17-stage project puts indicators on 340 platforms in London.",
+  "source_url": "https://www.railengineer.co.uk/wheres-my-tube/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1999-03-18",
+  "label": "Taipei's green man walks",
+  "detail": "An animated crossing figure appears with a countdown and breaks into a run at 10 seconds.",
+  "source_url": "https://udn.com/news/story/120910/8154753",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2001-03",
+  "label": "San Francisco's countdown pilot",
+  "detail": "The city starts fitting countdown signals at 14 intersections.",
+  "source_url": "https://live-popcenter-ws2.ws.asu.edu/sites/default/files/problems/pedestrian_injuries/PDFs/Markowitz_etal_2006.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2010-01-15",
+  "label": "US countdown rule takes effect",
+  "detail": "The 2009 manual requires countdowns on new signals where the change interval is longer than 7 seconds.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2009-12-16/html/E9-28322.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2010-06",
+  "label": "London tries pedestrian countdowns",
+  "detail": "Eight junctions join the trial, including Oxford Circus.",
+  "source_url": "https://tfl.gov.uk/info-for/media/press-releases/2010/june/londons-streets-first-in-england-to-trial-pedestrian-countdown-technology",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012-07",
+  "label": "Hyde Park goes quiet",
+  "detail": "Microphones are cut on Bruce Springsteen and Paul McCartney about 30 minutes past curfew.",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2012/07/16/156840164/twist-but-dont-shout-mccartney-springsteen-have-plug-pulled-in-london",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-12-31",
+  "label": "Clocks at every New York subway station",
+  "detail": "The last clocks go live on the 7 line, covering all 472 stations.",
+  "source_url": "https://qns.com/2018/01/7-line-stations-now-countdown-clocks-completes-installation-entire-subway-system/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-01-18",
+  "label": "The 11th US signal manual takes effect",
+  "detail": "It keeps the 7-second countdown rule and requires a steady hand for at least 2 seconds before traffic is released.",
+  "source_url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf",
+  "era": "2000-now"
+ }
+]

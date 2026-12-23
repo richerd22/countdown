@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1743-08-16",
+  "label": "Half a minute to get up",
+  "detail": "Jack Broughton's boxing rules give a downed fighter 30 seconds to be brought back to the side of the square.",
+  "source_url": "https://boxrec.com/wiki/index.php/Broughton%E2%80%99s_Rules",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1883",
+  "label": "The chess clock",
+  "detail": "Thomas Bright Wilson's double-faced clock gets its first use at the London tournament.",
+  "source_url": "https://en.chessbase.com/newsroom/post/london-1883-prelude-to-the-first-world-championship-match-april-26-1883-june-23-1883",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1927-09-22",
+  "label": "The long count",
+  "detail": "Jack Dempsey stands over Gene Tunney in Chicago and the count restarts. Tunney is down for 14 seconds by conservative estimates, and wins.",
+  "source_url": "https://vault.si.com/vault/1987/09/28/was-jack-dempsey-robbed-by-the-long-count",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1930",
+  "label": "The Academy leader",
+  "detail": "The film academy publishes a standard leader with a number every foot.",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1954-08-10",
+  "label": "24 seconds, tested",
+  "detail": "A scrimmage at a Syracuse high school tries out the shot clock before the NBA season.",
+  "source_url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1966",
+  "label": "The sweep hand becomes standard",
+  "detail": "The SMPTE Universal leader, counting seconds from 8 to 2, becomes an American Standard.",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1970",
+  "label": "The scoreboard counts",
+  "detail": "The NFL makes the stadium clock official when it merges with the AFL.",
+  "source_url": "https://www.footballzebras.com/2019/10/nfl100-for-half-of-nfl-history-the-official-time-was-not-on-the-scoreboard/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1972",
+  "label": "Three seconds, again",
+  "detail": "The clock is put back in the Olympic basketball final in Munich and the Soviet Union beats the United States 51-50.",
+  "source_url": "https://www.nbcsports.com/olympics/news/1972-olympic-basketball-final-ussr-usa-soviet-union-medals",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1982-11-02",
+  "label": "Countdown opens Channel 4",
+  "detail": "The British quiz with the 30-second clock is the first program on the new channel.",
+  "source_url": "https://learningonscreen.ac.uk/lbc/search/index.php/segment/0024800031011",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1990-01-15",
+  "label": "A tenth of a second",
+  "detail": "Trent Tucker beats Chicago with 0.1 left. The next season the NBA requires 0.3 seconds to catch and shoot.",
+  "source_url": "https://sport.sky.it/nba/2023/01/16/nba-trent-tucker-rule",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2012",
+  "label": "The longest second",
+  "detail": "An Olympic fencing semifinal in London stops and restarts on its last second until Britta Heidemann scores on Shin A-lam.",
+  "source_url": "https://www.cbsnews.com/news/olympic-fencer-sobs-for-half-hour-after-loss",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023",
+  "label": "Baseball gets a clock",
+  "detail": "The pitch timer arrives and the average nine-inning game drops to 2:39:49.",
+  "source_url": "https://www.mlb.com/news/mlb-attendance-mlb-tv-post-big-numbers-in-2023",
+  "era": "2000-now"
+ }
+]

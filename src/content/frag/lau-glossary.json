@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Countdown",
+  "definition": "A spoken backward count in fixed units that shows how much time is left before an event; also the preparations made while it runs.",
+  "section": "basics",
+  "source_url": "https://www.merriam-webster.com/dictionary/countdown"
+ },
+ {
+  "term": "Genesis countdown",
+  "definition": "Alexis McCrossen's name for a count after which the clock starts again, such as New Year.",
+  "section": "basics",
+  "source_url": "https://www.smithsonianmag.com/history/why-do-we-count-down-to-the-new-year-180979289/"
+ },
+ {
+  "term": "Apocalyptic countdown",
+  "definition": "McCrossen's name for a count that ends in disaster when the time runs out.",
+  "section": "basics",
+  "source_url": "https://www.smithsonianmag.com/history/why-do-we-count-down-to-the-new-year-180979289/"
+ },
+ {
+  "term": "Temporal orienting",
+  "definition": "Directing attention to a particular moment because a cue says when something will happen. It makes responses faster.",
+  "section": "basics",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393878/"
+ },
+ {
+  "term": "Dark pattern",
+  "definition": "A design that tricks or pressures shoppers. The Federal Trade Commission lists false countdown timers among them.",
+  "section": "basics",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers?"
+ },
+ {
+  "term": "Compte à rebours",
+  "definition": "French for countdown, filed under astronautics by Quebec's language office.",
+  "section": "basics",
+  "source_url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8494549/compte-a-rebours"
+ },
+ {
+  "term": "L-minus",
+  "definition": "The hours and minutes left until liftoff. It keeps running through planned holds.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/general/nasa-releases-artemis-ii-moon-mission-launch-countdown/"
+ },
+ {
+  "term": "T-minus",
+  "definition": "The position in the launch sequence. It stops during a planned hold.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/general/nasa-releases-artemis-ii-moon-mission-launch-countdown/"
+ },
+ {
+  "term": "H0",
+  "definition": "The zero point of a European launch count.",
+  "section": "launch",
+  "source_url": "https://cnes.fr/en/node/491"
+ },
+ {
+  "term": "X-minus",
+  "definition": "Japanese launch notation for the minutes before liftoff, as in X-10 for 10 minutes.",
+  "section": "launch",
+  "source_url": "https://fanfun.jaxa.jp/countdown/h3f9/files/h3f9_presskit_20260730.pdf"
+ },
+ {
+  "term": "Built-in hold",
+  "definition": "Spare time scheduled in a countdown so problems can be fixed without moving the liftoff time.",
+  "section": "launch",
+  "source_url": "https://lspcountdown.ndc.nasa.gov/help.html"
+ },
+ {
+  "term": "Terminal count",
+  "definition": "The final part of a launch countdown. For Artemis II it began at T-minus 10 minutes.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/general/nasa-releases-artemis-ii-moon-mission-launch-countdown/"
+ },
+ {
+  "term": "Ground launch sequencer",
+  "definition": "The ground computer program that ran Artemis II's count from T-minus 10 minutes. It gave the go for the rocket's own automated sequence at 33 seconds.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/general/nasa-releases-artemis-ii-moon-mission-launch-countdown/"
+ },
+ {
+  "term": "Go/no-go poll",
+  "definition": "A roll call of the launch team just before the count resumes. The launch director takes the last one.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/artemis-ii-launch"
+ },
+ {
+  "term": "Recycle",
+  "definition": "Setting the countdown clock back to an earlier point, as Apollo 17 did when it went from 30 seconds to 22 minutes.",
+  "section": "launch",
+  "source_url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_17a_Summary.htm"
+ },
+ {
+  "term": "Scrub",
+  "definition": "A decision not to launch that day.",
+  "section": "launch",
+  "source_url": "https://www.yahoo.com/news/nasa-moon-rocket-does-mean-162413876.html?fr=sycsrp_catchall"
+ },
+ {
+  "term": "DDO",
+  "definition": "The operations director at Europe's spaceport in French Guiana. The DDO counted down the first Ariane.",
+  "section": "launch",
+  "source_url": "https://www.esa.int/About_Us/ESA_history/Part_3_-_Preparing_for_the_launch"
+ },
+ {
+  "term": "01 commander",
+  "definition": "The person in charge of a Chinese launch, who also gives the final count.",
+  "section": "launch",
+  "source_url": "https://news.cgtn.com/news/2021-05-03/China-Space-Station-Who-does-the-countdown-to-blastoff--ZXqxxNLVqo/index.html"
+ }
+]

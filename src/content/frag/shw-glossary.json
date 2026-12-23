@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Pedestrian change interval",
+  "definition": "The flashing-hand phase of a crossing signal; the only time a US pedestrian countdown may show.",
+  "section": "street",
+  "source_url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf"
+ },
+ {
+  "term": "Buffer interval",
+  "definition": "The steady hand shown before conflicting traffic is released: at least 2 seconds in the current US manual, 3 in the one before.",
+  "section": "street",
+  "source_url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf"
+ },
+ {
+  "term": "MUTCD",
+  "definition": "Manual on Uniform Traffic Control Devices, the US federal rulebook for signs and signals.",
+  "section": "street",
+  "source_url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf"
+ },
+ {
+  "term": "Start-up lost time",
+  "definition": "The seconds a line of cars wastes getting moving when the light turns green.",
+  "section": "street",
+  "source_url": "https://maxapress.com/data/article/dts/preview/pdf/DTS-2023-0016.pdf"
+ },
+ {
+  "term": "Dot matrix indicator",
+  "definition": "The London Underground platform board, introduced in 1981, that shows the next trains and their minutes.",
+  "section": "street",
+  "source_url": "https://www.railengineer.co.uk/wheres-my-tube/"
+ },
+ {
+  "term": "ETA",
+  "definition": "Estimated time of arrival. In ride apps, a route planner's figure corrected by a prediction of how wrong it will be.",
+  "section": "street",
+  "source_url": "https://www.uber.com/en-US/blog/deepeta-how-uber-predicts-arrival-times/"
+ },
+ {
+  "term": "Egg timer",
+  "definition": "A small sandglass, usually set for 3 minutes, turned over to start and usually silent when done.",
+  "section": "street",
+  "source_url": "https://1900s.org.uk/1940s-egg-timers.htm"
+ },
+ {
+  "term": "Floor manager",
+  "definition": "The person on the studio floor who passes the control room's instructions and time cues to those on set.",
+  "section": "show",
+  "source_url": "https://openresearch.lsbu.ac.uk/download/160b94b5964bf199c2441f08e394354a63e5342ee5e0e48e3491e534af1befbc/85199/The%20TV%20Studio%20Production%20Handbook%20sample%20chapter.pdf"
+ },
+ {
+  "term": "Gallery",
+  "definition": "British word for a television control room.",
+  "section": "show",
+  "source_url": "https://openresearch.lsbu.ac.uk/download/160b94b5964bf199c2441f08e394354a63e5342ee5e0e48e3491e534af1befbc/85199/The%20TV%20Studio%20Production%20Handbook%20sample%20chapter.pdf"
+ },
+ {
+  "term": "Production assistant (PA)",
+  "definition": "In a British-style control room, the person who does the counting and keeps the stopwatches.",
+  "section": "show",
+  "source_url": "https://sites.google.com/bathspa.ac.uk/tv-technical-training/tvstudio/tv-gallery/production-assistant-pa"
+ },
+ {
+  "term": "Backtiming",
+  "definition": "Working backward from a fixed end time to find when something has to start.",
+  "section": "show",
+  "source_url": "https://worldradiohistory.com/BOOKSHELF-ARH/Education/Television-Production-Handbook-Zetti-1st-1961.pdf"
+ },
+ {
+  "term": "Heavy and light",
+  "definition": "Newsroom terms for a show running over or under its time.",
+  "section": "show",
+  "source_url": "https://uen.pressbooks.pub/writingforelectronicmedia/chapter/producing/"
+ },
+ {
+  "term": "Falling off air",
+  "definition": "Being cut off because a live program has run past its slot.",
+  "section": "show",
+  "source_url": "https://openresearch.lsbu.ac.uk/download/160b94b5964bf199c2441f08e394354a63e5342ee5e0e48e3491e534af1befbc/85199/The%20TV%20Studio%20Production%20Handbook%20sample%20chapter.pdf"
+ },
+ {
+  "term": "Standby",
+  "definition": "The call that tells an operator to be ready for a cue. The answer is \"standing by.\"",
+  "section": "show",
+  "source_url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/An_Introduction_to_Technical_Theatre_(Sanders)/01%3A_Chapters/1.15%3A_Stage_Crews_and_Production_Etiquette"
+ },
+ {
+  "term": "Go",
+  "definition": "The word that sets off a cue, spoken after the name of the cue.",
+  "section": "show",
+  "source_url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/An_Introduction_to_Technical_Theatre_(Sanders)/01%3A_Chapters/1.15%3A_Stage_Crews_and_Production_Etiquette"
+ },
+ {
+  "term": "Places",
+  "definition": "The last American call before a show, sending cast and crew to starting positions.",
+  "section": "show",
+  "source_url": "https://actingmagazine.com/2024/08/why-do-actors-say-thank-you-places/"
+ },
+ {
+  "term": "Beginners",
+  "definition": "The British version of places, called 5 minutes before the start.",
+  "section": "show",
+  "source_url": "https://getintotheatre.org/blog/how-to-understand-theatre-language-terms-and-definitions"
+ },
+ {
+  "term": "Timecode",
+  "definition": "A running clock of hours, minutes, seconds and frames that keeps lights, sound and video together.",
+  "section": "show",
+  "source_url": "https://blog.etcconnect.com/2017/02/time-smpte-works"
+ },
+ {
+  "term": "Dump button",
+  "definition": "The control that removes delayed material before it reaches the audience.",
+  "section": "show",
+  "source_url": "https://www.atlasobscura.com/articles/how-live-is-live-tv"
+ },
+ {
+  "term": "Newshole",
+  "definition": "The five-minute gap a public radio program leaves for a newscast.",
+  "section": "show",
+  "source_url": "https://help.prx.org/hc/en-us/articles/203648790"
+ }
+]

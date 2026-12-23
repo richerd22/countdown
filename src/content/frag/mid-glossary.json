@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Time ball",
+  "definition": "A large ball on a mast, dropped at a fixed time each day so ships could check their chronometers.",
+  "section": "midnight",
+  "source_url": "https://adsabs.harvard.edu/pdf/2010JAHH...13..194K"
+ },
+ {
+  "term": "Chronometer",
+  "definition": "The precise clock a ship carried; captains set it against a time signal in port.",
+  "section": "midnight",
+  "source_url": "https://adsabs.harvard.edu/pdf/2010JAHH...13..194K"
+ },
+ {
+  "term": "Constellation Ball",
+  "definition": "The Times Square ball introduced in November 2025: 12.5 feet across, 12,350 pounds, 5,280 crystals.",
+  "section": "midnight",
+  "source_url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+ },
+ {
+  "term": "Dimout",
+  "definition": "Wartime limits on city lights that kept the Times Square ball from dropping in 1942 and 1943.",
+  "section": "midnight",
+  "source_url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+ },
+ {
+  "term": "Leap second",
+  "definition": "An extra second, 23:59:60 UTC, added to keep atomic time in step with the Earth. The practice ends on May 20, 2027.",
+  "section": "midnight",
+  "source_url": "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027"
+ },
+ {
+  "term": "Joya no kane",
+  "definition": "The Japanese New Year ritual of striking a temple bell 108 times.",
+  "section": "midnight",
+  "source_url": "https://www.nippon.com/en/articles/-/19533"
+ },
+ {
+  "term": "Uvas de la suerte",
+  "definition": "The 12 lucky grapes eaten in Spain, one for each stroke of midnight.",
+  "section": "midnight",
+  "source_url": "https://time.com/6550868/new-years-traditions-around-the-world"
+ },
+ {
+  "term": "First footing",
+  "definition": "The Scottish custom that the first person into a home after midnight brings its luck.",
+  "section": "midnight",
+  "source_url": "https://time.com/6550868/new-years-traditions-around-the-world"
+ },
+ {
+  "term": "Hogmanay",
+  "definition": "The Scottish name for New Year's Eve.",
+  "section": "midnight",
+  "source_url": "https://time.com/6550868/new-years-traditions-around-the-world"
+ },
+ {
+  "term": "Date line",
+  "definition": "The line in the Pacific, roughly along the 180th meridian, where the calendar day changes.",
+  "section": "midnight",
+  "source_url": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+ },
+ {
+  "term": "Y2K",
+  "definition": "The fear that computers storing years as two digits would read 2000 as 1900.",
+  "section": "midnight",
+  "source_url": "https://time.com/5752129/y2k-bug-history/"
+ },
+ {
+  "term": "Synchrony",
+  "definition": "Moving or speaking in time with others; experiments link it to more cooperation.",
+  "section": "crowd",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/19152536/"
+ },
+ {
+  "term": "Period doubling",
+  "definition": "What clapping hands do as they fall into step: the rhythm slows to about half its rate.",
+  "section": "crowd",
+  "source_url": "https://arxiv.org/abs/cond-mat/0003001"
+ },
+ {
+  "term": "Tote board",
+  "definition": "The running total on a telethon, updated from time to time to create urgency.",
+  "section": "crowd",
+  "source_url": "https://theweek.com/articles/528966/all-night-telethons"
+ },
+ {
+  "term": "Exit poll",
+  "definition": "A survey of voters as they leave polling places; Britain's is released at 10 p.m. as polls close.",
+  "section": "crowd",
+  "source_url": "https://theconversation.com/the-exit-poll-what-is-it-how-is-it-made-and-how-did-it-become-such-an-accurate-prediction-of-election-results-233709"
+ },
+ {
+  "term": "Doomsday Clock",
+  "definition": "A symbolic clock set by the Bulletin of the Atomic Scientists since 1947. It does not run.",
+  "section": "crowd",
+  "source_url": "https://thebulletin.org/doomsday-clock/faq/"
+ },
+ {
+  "term": "Advent calendar",
+  "definition": "A calendar counting the days to Christmas, first printed commercially in the early 1900s.",
+  "section": "crowd",
+  "source_url": "https://www.npr.org/2022/12/11/1141855237/advent-calendar-history-evolution"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "fact": "New US pedestrian signals need a countdown where the flashing-hand phase is longer than 7 seconds.",
+  "source_url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf"
+ },
+ {
+  "fact": "A US countdown display goes black after zero and stays dark until the next countdown.",
+  "source_url": "https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm"
+ },
+ {
+  "fact": "Taipei's animated green man walks faster once 10 seconds are left.",
+  "source_url": "https://udn.com/news/story/120910/8154753"
+ },
+ {
+  "fact": "Studies of pedestrian countdowns range from a 70 percent cut in crashes to a 26 percent increase.",
+  "source_url": "https://www.fhwa.dot.gov/publications/research/safety/19046/19046.pdf"
+ },
+ {
+  "fact": "Seattle bus riders with live arrival times guessed a 7.5-minute wait; those without guessed 9.9.",
+  "source_url": "https://ideas.repec.org/a/eee/transa/v45y2011i8p839-848.html"
+ },
+ {
+  "fact": "The first parking meters charged a nickel an hour in Oklahoma City in 1935.",
+  "source_url": "https://www.okhistory.org/publications/enc/entry?entry=PA015"
+ },
+ {
+  "fact": "Accessible US elevator doors must stay fully open at least 3 seconds, whatever button you press.",
+  "source_url": "https://www.access-board.gov/ada/guides/chapter-4-elevators-and-platform-lifts/"
+ },
+ {
+  "fact": "The half-hour call is 30 minutes before curtain in the US and 35 in Britain.",
+  "source_url": "https://www.oreilly.com/library/view/stage-management-basics/9781317336525/xhtml/Glossary2.xhtml"
+ },
+ {
+  "fact": "The six BBC pips were first broadcast on February 5, 1924.",
+  "source_url": "https://www.rmg.co.uk/stories/time/bbc-pips-royal-observatory-greenwich-time-service"
+ },
+ {
+  "fact": "Eurovision stagehands had 48 seconds to change the set between acts in 2026.",
+  "source_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/05/16/the-ninjas-who-swap-out-eurovision-song-contest-sets-in-48-seconds"
+ },
+ {
+  "fact": "At 15 inches a second, a seven-second tape delay needed about nine feet of tape.",
+  "source_url": "https://www.atlasobscura.com/articles/how-live-is-live-tv"
+ },
+ {
+  "fact": "Coachella's first weekend of 2023 ran past curfew three nights running, for $117,000 in fines.",
+  "source_url": "https://abc7.com/coachella-city-of-indio-curfew-rules-frank-ocean-set/13151822"
+ }
+]

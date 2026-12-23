@@ -1,0 +1,336 @@
+[
+ {
+  "name": "Boxing count",
+  "where": "Boxing rings",
+  "year": "1865 (some say 1867)",
+  "kind": "Sport",
+  "length": "10 seconds",
+  "detail": "Counted up by a person. Rule 4 of the Queensberry rules.",
+  "source_url": "https://wbaboxing.com/boxing-news/160-years-of-the-queensberry-rules"
+ },
+ {
+  "name": "Chess clock",
+  "where": "Tournament chess",
+  "year": "1883",
+  "kind": "Sport",
+  "length": "Set by the event",
+  "detail": "Two linked clocks; only the player to move loses time.",
+  "source_url": "https://www.chess.com/blog/GeneralSalesTax/the-history-of-the-chess-game-clock"
+ },
+ {
+  "name": "Academy leader",
+  "where": "Film projection booths",
+  "year": "1930",
+  "kind": "Stage and screen",
+  "length": "11 to 3, one number a foot",
+  "detail": "Numbers are upside down. The last one is 3.",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html"
+ },
+ {
+  "name": "NBA shot clock",
+  "where": "NBA arenas",
+  "year": "1954",
+  "kind": "Sport",
+  "length": "24 seconds",
+  "detail": "From 2,880 seconds in a game divided by 120 shots. Tried out in a Syracuse scrimmage on August 10, 1954.",
+  "source_url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
+ },
+ {
+  "name": "SMPTE Universal leader",
+  "where": "Film and television",
+  "year": "1966",
+  "kind": "Stage and screen",
+  "length": "8 to 2, one number a second",
+  "detail": "Proposed in 1965, made an American Standard in 1966. Has a sweep hand.",
+  "source_url": "https://lostleaders.mattsoar.com/standards/index.html"
+ },
+ {
+  "name": "Kennedy Space Center countdown clock",
+  "where": "Press site, Florida",
+  "year": "1969",
+  "kind": "Science",
+  "length": "Set by the launch",
+  "detail": "About 26 feet long. The original digits were made of 40-watt bulbs.",
+  "source_url": "https://www.space.com/27328-nasa-countdown-clock-replacement.html"
+ },
+ {
+  "name": "Tomato kitchen timer",
+  "where": "Desks and kitchens",
+  "year": "1980s",
+  "kind": "Home",
+  "length": "25 minutes",
+  "detail": "Francesco Cirillo built a time-management method around it.",
+  "source_url": "https://www.cityam.com/want-improve-your-focus-wind-kitchen-timer/"
+ },
+ {
+  "name": "Countdown clock",
+  "where": "Channel 4, UK",
+  "year": "1982",
+  "kind": "Stage and screen",
+  "length": "30 seconds",
+  "detail": "The same 30 seconds for letters, numbers and the conundrum.",
+  "source_url": "https://www.h2g2.com/edited_entry/A1106443"
+ },
+ {
+  "name": "Taipei walking man",
+  "where": "Taipei, Taiwan",
+  "year": "1998",
+  "kind": "Street",
+  "length": "Length of the crossing",
+  "detail": "The animated figure walks faster when the number drops below 10.",
+  "source_url": "https://doodles.google/doodle/xiaolurens-17th-birthday/"
+ },
+ {
+  "name": "FIBA shot clock",
+  "where": "International basketball",
+  "year": "2000",
+  "kind": "Sport",
+  "length": "24 seconds",
+  "detail": "Was 30 seconds before 2000.",
+  "source_url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
+ },
+ {
+  "name": "Digital cinema leader",
+  "where": "Digital cinema files",
+  "year": "2009",
+  "kind": "Stage and screen",
+  "length": "8 seconds",
+  "detail": "Keeps the hand and the beep at the two-second mark.",
+  "source_url": "https://pub.smpte.org/doc/rp428-6/20090603-pub/rp0428-6-2009.pdf"
+ },
+ {
+  "name": "NBA offensive rebound reset",
+  "where": "NBA arenas",
+  "year": "2018",
+  "kind": "Sport",
+  "length": "14 seconds",
+  "detail": "What a team gets after recovering its own miss off the rim. It was 24 before.",
+  "source_url": "https://official.nba.com/nba-board-of-governors-approves-rules-changes-for-2018-19-season/"
+ },
+ {
+  "name": "Tennis serve clock",
+  "where": "US Open and tour events",
+  "year": "2018",
+  "kind": "Sport",
+  "length": "25 seconds",
+  "detail": "The umpire can pause it or set it back to 25.",
+  "source_url": "https://www.wtatennis.com/news/1441041/usta-wta-and-atp-implement-rules-innovations-throughout-american-summer"
+ },
+ {
+  "name": "Climate Clock",
+  "where": "Union Square, New York",
+  "year": "2020",
+  "kind": "Street",
+  "length": "A little over seven years at launch",
+  "detail": "Took over a 15-digit public artwork on September 19, 2020.",
+  "source_url": "https://www.cbsnews.com/news/climate-change-clock-new-york-city-time-remaining-global-deadline"
+ },
+ {
+  "name": "MLB pitch timer, bases empty",
+  "where": "Major League Baseball",
+  "year": "2023",
+  "kind": "Sport",
+  "length": "15 seconds",
+  "detail": "A late pitcher is charged a ball; a late batter, a strike.",
+  "source_url": "https://www.mlb.com/glossary/rules/pitch-timer"
+ },
+ {
+  "name": "Cricket stop clock",
+  "where": "Full-member ODIs and T20Is",
+  "year": "2023",
+  "kind": "Sport",
+  "length": "60 seconds",
+  "detail": "Began as a trial in December 2023, permanent from June 2024. Two warnings, then five runs.",
+  "source_url": "https://www.icc-cricket.com/news/stop-clock-set-to-become-a-permanent-fixture-in-white-ball-internationals-from-t20-world-cup-2024"
+ },
+ {
+  "name": "MLB pitch timer, runners on",
+  "where": "Major League Baseball",
+  "year": "2024",
+  "kind": "Sport",
+  "length": "18 seconds",
+  "detail": "Was 20 seconds in 2023, the first season with a timer.",
+  "source_url": "https://www.mlb.com/glossary/rules/pitch-timer"
+ },
+ {
+  "name": "Water polo possession clock",
+  "where": "World Aquatics water polo",
+  "year": "2025",
+  "kind": "Sport",
+  "length": "28 seconds, then 18",
+  "detail": "The 18 is for a further possession by the same team.",
+  "source_url": "https://d1s9j44aio5gjs.cloudfront.net/2024/08/World-Aquatics-Water-Polo-rule-changes-June-2025-Summary-of-Changes.pdf"
+ },
+ {
+  "name": "Rugby conversion limit",
+  "where": "World Rugby law trial",
+  "year": "2025",
+  "kind": "Sport",
+  "length": "60 seconds",
+  "detail": "Was 90 seconds.",
+  "source_url": "https://passport.world.rugby/laws-of-the-game/laws-news/2025-01-global-law-trials/"
+ },
+ {
+  "name": "Milano Cortina 2026 countdown clock",
+  "where": "Piazza del Duomo, Milan",
+  "year": "2025",
+  "kind": "Street",
+  "length": "One year",
+  "detail": "A snow globe with two displays, one for each Games.",
+  "source_url": "https://www.olympics.com/ioc/news/omega-unveils-countdown-clock-to-mark-one-year-to-go-until-milano-cortina-2026"
+ },
+ {
+  "name": "NBA game clock",
+  "where": "NBA arenas",
+  "kind": "Sport",
+  "length": "12 minutes a period",
+  "detail": "Shows tenths in the last minute.",
+  "source_url": "https://official.nba.com/rule-no-5-scoring-and-timing"
+ },
+ {
+  "name": "NFL play clock",
+  "where": "NFL stadiums",
+  "kind": "Sport",
+  "length": "40 seconds",
+  "detail": "Runs from the end of one play to the next snap.",
+  "source_url": "https://operations.nfl.com/the-rules/nfl-video-rulebook/play-clock"
+ },
+ {
+  "name": "NFL play clock after a stoppage",
+  "where": "NFL stadiums",
+  "kind": "Sport",
+  "length": "25 seconds",
+  "detail": "Used after timeouts, penalties, changes of possession and the two-minute warning.",
+  "source_url": "https://operations.nfl.com/the-rules/nfl-video-rulebook/play-clock"
+ },
+ {
+  "name": "Volleyball service limit",
+  "where": "Olympic volleyball",
+  "kind": "Sport",
+  "length": "8 seconds",
+  "detail": "From the referee's whistle to the hit.",
+  "source_url": "https://www.nbcolympics.com/news/volleyball-101-rules"
+ },
+ {
+  "name": "Snooker Shoot Out shot clock",
+  "where": "Snooker Shoot Out",
+  "kind": "Sport",
+  "length": "15 seconds, then 10",
+  "detail": "Tightens for the last five minutes of a 10-minute frame.",
+  "source_url": "https://snookerhq.com/explainers/snooker-shoot-out-rules-explained/"
+ },
+ {
+  "name": "Formula 1 start lights",
+  "where": "Formula 1 grids",
+  "kind": "Sport",
+  "length": "Five lights, then 0.2 to 3 seconds",
+  "detail": "The final wait is random and set by computer.",
+  "source_url": "https://www.formula1.com/en/latest/article.rapid-decisions-driver-skills-and-intricate-procedures-why-race-starts-are.3uziERC5iPE5EYOPRmerXU.html"
+ },
+ {
+  "name": "Alpine ski start clock",
+  "where": "FIS races",
+  "kind": "Sport",
+  "length": "Beeps for the last 5 seconds",
+  "detail": "At least 100 decibels, low tone then high at zero.",
+  "source_url": "https://assets.fis-ski.com/f/252177/x/7e6bba2b44/timing_booklet_alpine_para_alpine.pdf"
+ },
+ {
+  "name": "Sailing start sequence",
+  "where": "Fleet racing",
+  "kind": "Sport",
+  "length": "5 minutes",
+  "detail": "Flags at five, four, one and zero. The flags are official, not the horn.",
+  "source_url": "https://static.cal-sailing.org/files/2025-2028-RRS-with-Changes-and-Corrections.pdf"
+ },
+ {
+  "name": "Rowing two-minute call",
+  "where": "World Rowing regattas",
+  "kind": "Sport",
+  "length": "2 minutes",
+  "detail": "Crews are under starter's orders from here. The green light follows a variable pause.",
+  "source_url": "https://worldrowing.com/wp-content/uploads/2026/01/2026_5_Start_0105.pdf"
+ },
+ {
+  "name": "League of Legends draft timer",
+  "where": "Esports World Cup 2026",
+  "kind": "Sport",
+  "length": "Trades close at 20 seconds",
+  "detail": "Coaches leave the stage at five and are muted at zero.",
+  "source_url": "https://cdn.esportsworldcup.com/resources/uploads/EWC_26_League_of_Legends_Rulebook_a31ae07a83.pdf"
+ },
+ {
+  "name": "Pedestrian countdown signal",
+  "where": "United States crosswalks",
+  "kind": "Street",
+  "length": "Any crossing phase over 7 seconds",
+  "detail": "Required by the 2009 federal manual. Shown only with the flashing hand, then dark after zero.",
+  "source_url": "https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm"
+ },
+ {
+  "name": "UK commercial clock",
+  "where": "UK television ads",
+  "kind": "Stage and screen",
+  "length": "7 seconds, then 3 of black",
+  "detail": "The ad starts at 10:00:00 exactly.",
+  "source_url": "https://help.clearcast.co.uk/en/article/how-do-i-create-a-clock-number-and-slate"
+ },
+ {
+  "name": "RTE program clock",
+  "where": "Irish television",
+  "kind": "Stage and screen",
+  "length": "At least 20 seconds",
+  "detail": "Must be a round face with a hand moving in one-second steps.",
+  "source_url": "https://about.rte.ie/commissioning/wp-content/uploads/sites/3/2019/02/A-Guide-To-Commissioned-Programmes.pdf"
+ },
+ {
+  "name": "Jeopardy! final question music",
+  "where": "United States television",
+  "kind": "Stage and screen",
+  "length": "30 seconds",
+  "detail": "A 14-second tune, stretched to fit.",
+  "source_url": "https://www.bmi.com/news/entry/20030618merv_griffin_for_merv_griffin_14_seconds_can_last_a_lifetime"
+ },
+ {
+  "name": "The half",
+  "where": "British theater",
+  "kind": "Stage and screen",
+  "length": "35 minutes before curtain",
+  "detail": "Called half an hour before the actors are needed on stage.",
+  "source_url": "https://getintotheatre.org/blog/how-to-understand-theatre-language-terms-and-definitions"
+ },
+ {
+  "name": "Sand egg timer",
+  "where": "Kitchens",
+  "kind": "Home",
+  "length": "3 minutes",
+  "detail": "Common before the early 1940s. Makes no sound, so somebody has to watch it.",
+  "source_url": "https://1900s.org.uk/1940s-egg-timers.htm"
+ },
+ {
+  "name": "Ship's log glass",
+  "where": "Sailing ships",
+  "kind": "Science",
+  "length": "28 seconds",
+  "detail": "A sandglass timed the knotted line that measured speed.",
+  "source_url": "https://collection.thedockyard.co.uk/objects/8908"
+ },
+ {
+  "name": "Time-O-Lite darkroom timer",
+  "where": "Photo darkrooms",
+  "year": "About 1960",
+  "kind": "Science",
+  "length": "Up to 60 seconds",
+  "detail": "Made by the Industrial Timer Corporation of Parsippany, New Jersey.",
+  "source_url": "https://hoodmuseum.dartmouth.edu/objects/2007.1.139"
+ },
+ {
+  "name": "Time Timer",
+  "where": "Homes and classrooms",
+  "year": "Late 1990s",
+  "kind": "Home",
+  "length": "60 minutes in one version",
+  "detail": "A red disk shows the time left.",
+  "source_url": "https://timetimer.com/blogs/news/the-creation-of-time-timer-jan-s-story"
+ }
+]

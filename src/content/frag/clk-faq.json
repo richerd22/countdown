@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do old films start with a countdown?",
+  "a": "It gave the projector time to reach full speed and told the projectionist how much film was left before the picture. Audiences rarely saw it.",
+  "section": "leader"
+ },
+ {
+  "q": "Why does the film countdown stop at 2?",
+  "a": "On the 1960s leader the 2 appears for one frame and then the leader is black for 47 frames, so nothing shows in the last two seconds before the picture.",
+  "section": "leader"
+ },
+ {
+  "q": "What is the beep in a film countdown?",
+  "a": "It is the 2-pop, a one-frame tone exactly two seconds before the picture starts. Editors and mixers use it to line up sound and picture.",
+  "section": "leader"
+ },
+ {
+  "q": "What are the marks in the corner of old movies?",
+  "a": "They are changeover cues. The first told the projectionist to start the second projector and the next told them to switch.",
+  "section": "leader"
+ },
+ {
+  "q": "Why is the NBA shot clock 24 seconds?",
+  "a": "A game is 2,880 seconds long and its inventors reckoned a good one had about 120 shots. Dividing one by the other gives 24.",
+  "section": "clocks"
+ },
+ {
+  "q": "How long is the MLB pitch clock?",
+  "a": "15 seconds with the bases empty and 18 with runners on base. It was 20 with runners on in 2023.",
+  "section": "clocks"
+ },
+ {
+  "q": "Why does the soccer clock count up?",
+  "a": "The referee adds time for stoppages at the end of each half, so the match does not end at a fixed moment on the clock.",
+  "section": "clocks"
+ },
+ {
+  "q": "How long do Formula 1 start lights stay on?",
+  "a": "Five red lights come on one by one, then all go out after a random wait of 0.2 to 3 seconds. The race starts when they go out.",
+  "section": "clocks"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Count-in",
+  "definition": "A short lead given by voice, sticks, gesture or click that tells players the tempo and the meter before the music starts. Also called a count-off.",
+  "section": "music",
+  "source_url": "https://www.sweetwater.com/insync/count-off-count/"
+ },
+ {
+  "term": "Bar",
+  "definition": "One group of beats. In 4/4 a bar has four, which is why the usual count goes to four. A count-in normally lasts one or two bars.",
+  "section": "music",
+  "source_url": "https://www.sweetwater.com/insync/count-off-count/"
+ },
+ {
+  "term": "Stick clicks",
+  "definition": "A drummer's count-in made by tapping the sticks together instead of, or along with, counting aloud.",
+  "section": "music",
+  "source_url": "https://tigerbill.com/drumlessons/drumcountoff.htm"
+ },
+ {
+  "term": "Pickup",
+  "definition": "Notes that come before the first full bar of a tune. They make the count-off harder to time.",
+  "section": "music",
+  "source_url": "https://www.elon.edu/u/academics/arts-and-sciences/jazz-studies/?p=1727"
+ },
+ {
+  "term": "Dut",
+  "definition": "A spoken syllable a marching drumline uses in place of a number to keep time before an entrance.",
+  "section": "music",
+  "source_url": "https://theinstrumentalist.com/august-2014/demystifying-marching-percussion/"
+ },
+ {
+  "term": "Preparatory gesture",
+  "definition": "The conductor's movement just before an entrance, which shows tempo, volume and style without a word.",
+  "section": "music",
+  "source_url": "https://pressbooks.pub/musicinmotion/chapter/chapter-3-preps-cues-and-releases/"
+ },
+ {
+  "term": "Click track",
+  "definition": "A steady pulse in the musicians' headphones. A two-bar lead is common before the song starts.",
+  "section": "music",
+  "source_url": "https://www.soundonsound.com/techniques/creating-click-tracks-drummers"
+ },
+ {
+  "term": "Breakdown",
+  "definition": "The part of a dance track where the groove is stripped back to a few elements before it builds again.",
+  "section": "music",
+  "source_url": "https://eprints.whiterose.ac.uk/145911/1/Solberg%26Dibben2019.pdf"
+ },
+ {
+  "term": "Build-up",
+  "definition": "The stretch of a dance track where layers and drum rolls stack up to signal that the drop is coming.",
+  "section": "music",
+  "source_url": "https://eprints.whiterose.ac.uk/145911/1/Solberg%26Dibben2019.pdf"
+ },
+ {
+  "term": "Drop",
+  "definition": "In dance music, the moment the full beat returns after a build-up.",
+  "section": "music",
+  "source_url": "https://eprints.whiterose.ac.uk/145911/1/Solberg%26Dibben2019.pdf"
+ },
+ {
+  "term": "Chart countdown",
+  "definition": "A radio or TV show that plays a ranked list from the lowest place to No. 1.",
+  "section": "music",
+  "source_url": "https://www.museum.tv/radio-encyclopedia/american-top-40"
+ },
+ {
+  "term": "Baseless countdown timer",
+  "definition": "The FTC staff's name for a fake clock on a shopping page that goes away or resets when it runs out.",
+  "section": "now",
+  "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"
+ },
+ {
+  "term": "Product drop",
+  "definition": "A limited release at an announced time, often with a line outside the shop or a queue online.",
+  "section": "now",
+  "source_url": "https://www.queue-it.com/blog/drop-culture/"
+ },
+ {
+  "term": "Waiting room",
+  "definition": "A holding page that opens before an online ticket sale and feeds buyers into a line.",
+  "section": "now",
+  "source_url": "https://discover.ticketmaster.com/how-ticketmaster-queue-works/"
+ },
+ {
+  "term": "Premiere",
+  "definition": "A YouTube video released at a set time with a shared countdown, which viewers can rewind but not skip ahead in.",
+  "section": "now",
+  "source_url": "https://support.google.com/youtube/answer/9080341?hl=en"
+ },
+ {
+  "term": "Carbon budget",
+  "definition": "The amount of carbon dioxide that can still be emitted for a given chance of staying under a warming limit. The Climate Clock counts down to the end of one.",
+  "section": "now",
+  "source_url": "https://climateclock.world/our-deadline"
+ }
+]
