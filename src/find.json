@@ -1,0 +1,112 @@
+{
+ "name": "The Countdown",
+ "titles": {
+  "basics": "Why we count backward, and who invented the countdown",
+  "clocks": "Shot clocks, pitch clocks and countdowns in sport",
+  "crowd": "Why crowds count down together",
+  "launch": "Rocket launch countdowns: T-minus, holds and scrubs",
+  "leader": "The film countdown: Academy leader, cue marks, the 2-pop",
+  "midnight": "New Year's Eve countdowns and the Times Square ball",
+  "music": "Count-ins, drops and chart countdowns in music",
+  "now": "Countdown timers now: drops, sales, games and movie bombs",
+  "show": "Backstage countdowns: live TV, theater cues and timecode",
+  "street": "Crosswalk countdowns, microwaves and elevator buttons"
+ },
+ "noticed": [
+  [
+   "The bomb stops at one",
+   "/now/#why-do-movie-bombs-always-stop-with-a-second-to-spare"
+  ],
+  [
+   "I hit the elevator button 11 times",
+   "/street/#does-the-elevator-door-close-button-do-anything"
+  ],
+  [
+   "8, 7, 6... then nothing at 2",
+   "/leader/#why-does-the-countdown-stop-at-2"
+  ],
+  [
+   "One minute left, says the washer",
+   "/street/#why-does-the-washing-machine-say-one-minute-for-so-long"
+  ],
+  [
+   "The rocket stopped at T-minus 10",
+   "/launch/#why-does-a-launch-countdown-stop-on-purpose"
+  ],
+  [
+   "24 seconds? Why 24?",
+   "/clocks/#why-is-the-nba-shot-clock-24-seconds"
+  ],
+  [
+   "Only 3 left in your cart!",
+   "/basics/#are-the-countdown-timers-on-shopping-sites-real"
+  ],
+  [
+   "The host held up three fingers",
+   "/show/#why-does-the-floor-manager-go-silent-before-on-air"
+  ],
+  [
+   "On three, or after three?",
+   "/basics/#in-rock-paper-scissors-do-you-throw-on-three-or-after-three"
+  ],
+  [
+   "There's a woman in the countdown",
+   "/leader/#who-are-the-women-in-film-leader"
+  ],
+  [
+   "The drummer clicked his sticks",
+   "/music/#why-do-drummers-click-their-sticks"
+  ],
+  [
+   "They dropped a what at midnight?",
+   "/midnight/#why-does-a-ball-drop-at-new-year"
+  ]
+ ],
+ "headings": {
+  "launch": {
+   "what-happens-in-the-last-10-minutes": "What happens in the last 10 minutes before a rocket launch?",
+   "who-says-the-numbers": "Who says the numbers in a rocket countdown?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "midnight": [
+   {
+    "at": "when-did-the-first-ball-drop-in-times-square",
+    "name": "The Neon",
+    "url": "https://neon.cold.fyi/times/#when-did-the-new-year-s-eve-ball-first-drop",
+    "text": "When did the New Year's Eve ball first drop?"
+   }
+  ],
+  "leader": [
+   {
+    "at": "what-is-the-2-pop",
+    "name": "The Test Card",
+    "url": "https://testcard.cold.fyi/bars/#what-is-the-tone-that-plays-with-color-bars",
+    "text": "What is the tone that plays with color bars?"
+   },
+   {
+    "at": "what-are-the-cigarette-burns-in-the-corner-of-old-films",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/prints/#how-did-a-projectionist-show-a-whole-movie-without-a-break",
+    "text": "The dots in the corner were a signal to the projectionist"
+   }
+  ],
+  "music": [
+   {
+    "at": "what-is-a-count-in-for",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/basics/#what-is-a-count-in-and-why-do-bands-need-one",
+    "text": "What is a count-in, and why do bands need one?"
+   }
+  ],
+  "show": [
+   {
+    "at": "what-is-timecode-and-why-do-big-shows-run-on-it",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/timecode/#what-is-timecode-and-how-do-you-read-it",
+    "text": "What is timecode, and how do you read it?"
+   }
+  ]
+ }
+}
